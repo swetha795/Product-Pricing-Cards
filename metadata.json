@@ -1,0 +1,6 @@
+{
+  "name": "Cadenza Pricing",
+  "description": "Responsive SaaS product pricing cards platform with monthly and yearly billing toggle in a Chocolate and Caramel palette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
