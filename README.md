@@ -35,7 +35,7 @@ Getting Started
 
 1. Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/swetha795/Product-Pricing-Cards.git
 
 2. Open the Project
 
@@ -47,7 +47,7 @@ Open the "index.html" file in your browser.
 
 Live Demo
 
-Add your deployed project link here.
+
 
 Project Structure
 
